@@ -112,14 +112,14 @@ nav.main a.cta{background:#fff;color:#0b0b0c;border-radius:2px;margin-left:8px;p
 @keyframes drift{to{transform:scale(1.08) translateX(-2%)}}
 .hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0b0c 30%,#0b0b0c00 62%),linear-gradient(180deg,#0b0b0c00 55%,#0b0b0c 100%)}
 .hero .ph img{left:auto;right:0;width:68%}
-@media(max-width:760px){.hero.has-video{min-height:100svh}.hero.has-video .ph img{display:none}.hero.has-video .ph::after{background:linear-gradient(180deg,#0b0b0c00 30%,#0b0b0cf2 66%)}.hero.has-video .wrap{padding-top:52svh}}
-@media(max-width:760px){.hero .ph img{width:100%;height:78vw;bottom:auto}.hero .ph::after{background:linear-gradient(180deg,#0b0b0c00 30vw,#0b0b0c 76vw)}.hero .wrap{padding-top:72vw}.hero{min-height:0}}
 .hero .wrap{position:relative;z-index:1;width:100%;padding-top:120px;padding-bottom:clamp(36px,5vw,64px)}
-.hero .kick{font-weight:600;color:var(--silver);margin-bottom:14px}
+.hero .kick{font-weight:600;color:var(--silver);margin-bottom:14px;text-shadow:0 1px 8px #000}
 .hlogo{width:clamp(72px,8vw,104px);height:auto;margin-bottom:18px;box-shadow:0 0 0 2px #ffffff40;border-radius:50%}
 .hero h1{font-size:clamp(56px,11vw,150px);line-height:.86;max-width:12ch}
 .hero h1 i{font-style:italic;color:var(--silver)}
 .hero p.sub{font-size:clamp(18px,2vw,22px);color:#d6d9dc;max-width:46ch;margin:22px 0 0}
+@media(max-width:760px){.hlogo{display:none}.hero.has-video{min-height:0}.hero.has-video .ph img{display:none}.hero.has-video .ph video{height:62svh;bottom:auto;object-position:center 30%}.hero.has-video .ph::after{background:linear-gradient(180deg,#0b0b0c00 38svh,#0b0b0c 62svh)}.hero.has-video .wrap{padding-top:56svh}}
+@media(max-width:760px){.hero .ph img{width:100%;height:96vw;bottom:auto;object-position:62% 20%!important}.hero .ph::after{background:linear-gradient(180deg,#0b0b0c00 50vw,#0b0b0c 94vw)}.hero>.wrap{padding-top:84vw}.hero{min-height:0}}
 .quick{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:clamp(30px,5vw,54px);border-top:1px solid #ffffff2e}
 .quick a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 16px 18px 0;text-decoration:none;font:800 clamp(17px,1.8vw,22px)/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;border-right:1px solid #ffffff1f;margin-right:16px}
 .quick a:last-child{border-right:0;margin-right:0}
@@ -683,7 +683,7 @@ footer .fine{margin-top:44px;padding-top:20px;border-top:1px solid #ffffff1f;fon
    Each item that takes a photo has an img field: "img/your-file.jpg".
    ========================================================================= */
 
-const HERO_VIDEO = "video/hero-loop.mp4"; /* plays on phones; desktop shows the hero photo */
+const HERO_VIDEO = ""; /* optional: a clean clip (no watermarks or music) plays behind the headline on phones */
 
 /* News. pos (optional) moves the photo inside its frame, e.g. "center 10%" shows more of the top.
    cat: High School | Youth | Game Recaps | Player Highlights | Events | Announcements | Camps & Clinics
