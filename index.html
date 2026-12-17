@@ -928,7 +928,7 @@ if ($("videoGrid")) $("videoGrid").innerHTML = local.length || yt.length ? local
 if (HERO_VIDEO && matchMedia("(max-width:760px)").matches && !matchMedia("(prefers-reduced-motion: reduce)").matches) { const v = $("heroVid"); v.src = HERO_VIDEO; v.hidden = false; v.autoplay = true; document.querySelector(".hero").classList.add("has-video"); v.play().catch(()=>{}); }
 
 /* photos: show when the file exists */
-function photos(){ for (const img of document.querySelectorAll("img[data-photo]:not([data-ok])")) { img.dataset.ok = 1; const ok = () => img.parentElement.classList.add("has-img"), bad = () => img.remove(); if (img.complete) (img.naturalWidth ? ok : bad)(); else { img.addEventListener("load", ok); img.addEventListener("error", bad); } } }
+function photos(){ for (const img of document.querySelectorAll("img[data-photo]:not([data-ok])")) { img.dataset.ok = 1; const ok = () => img.parentElement.classList.add("has-img"), bad = () => img.remove(); img.addEventListener("load", ok); img.addEventListener("error", bad); if (img.complete && img.naturalWidth) ok(); else if (img.complete && img.loading !== "lazy" && img.getAttribute("src")) { const t = new Image(); t.onload = ok; t.onerror = bad; t.src = img.currentSrc || img.src; } } }
 photos();
 
 /* scroll reveal */
