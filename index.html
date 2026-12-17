@@ -505,6 +505,7 @@ nav.main a.cta{background:#fff;color:#0b0b0c;border-radius:2px;margin-left:8px;p
 .vid{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line)}
 .reels{display:grid;gap:16px;grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(max-width:900px){.reels{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.vw{position:relative}.vp{position:absolute;right:10px;bottom:10px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:#0b0b0cb3;color:#fff;font:700 13px Barlow,sans-serif;cursor:pointer;letter-spacing:-1px}.vp:hover{background:#0b0b0c}
 .reel video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#0b0b0c}
 .reel .t{padding:12px 2px}.reel b{display:block;font:800 22px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase}.reel span{font-size:13.5px;color:var(--mute)}
 .vid .ph{aspect-ratio:16/9}
@@ -910,13 +911,16 @@ $("logoGrid").innerHTML = SPONSORS.map(s => `<a href="${esc(s.url)}">${s.logo?`<
 /* photographer stand-in */
 $("pgCredit").textContent = PHOTOGRAPHER.name ? "Photos by " + PHOTOGRAPHER.name : "";
 $("pgAction").innerHTML = PHOTOGRAPHER.url ? `<a class="btn solid" href="${esc(PHOTOGRAPHER.url)}">View game galleries</a>` : `<span class="soon">Gallery link coming soon</span>`;
-const reel = v => `<div class="reel"><video muted loop playsinline autoplay preload="metadata" poster="${esc(v.poster||"")}" src="${esc(v.file)}" aria-label="${esc(v.title)} highlight video"></video><div class="t"><b>${esc(v.title)}</b><span>${esc(v.cat||"")}${v.credit?" · "+esc(v.credit):""}</span></div></div>`;
+const reel = v => `<div class="reel"><div class="vw"><button class="vp" type="button" aria-label="Pause video">❚❚</button><video muted loop playsinline autoplay preload="metadata" poster="${esc(v.poster||"")}" src="${esc(v.file)}" aria-label="${esc(v.title)} highlight video"></video></div><div class="t"><b>${esc(v.title)}</b><span>${esc(v.cat||"")}${v.credit?" · "+esc(v.credit):""}</span></div></div>`;
 const local = VIDEOS.filter(v => v.file), yt = VIDEOS.filter(v => v.youtube);
 $("homeReels").innerHTML = local.slice(0,4).map(reel).join("");
-$("mediaReels").innerHTML = local.slice(0,4).map(v => `<figure><video muted loop playsinline autoplay preload="auto" poster="${esc(v.poster||"")}" src="${esc(v.file)}" aria-label="${esc(v.title)} highlight video"></video><figcaption>${esc(v.title)}<small>${esc(v.credit||"")}</small></figcaption></figure>`).join("");
-const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
+$("mediaReels").innerHTML = local.slice(0,4).map(v => `<figure><div class="vw"><button class="vp" type="button" aria-label="Pause video">❚❚</button><video muted loop playsinline autoplay preload="auto" poster="${esc(v.poster||"")}" src="${esc(v.file)}" aria-label="${esc(v.title)} highlight video"></video></div><figcaption>${esc(v.title)}<small>${esc(v.credit||"")}</small></figcaption></figure>`).join("");
+const REDUCED = false; /* highlight reels autoplay muted for everyone; each has a pause button */
 const startVid = v => { v.muted = true; v.defaultMuted = true; v.setAttribute("muted",""); const go = () => v.play().catch(() => {}); v.readyState > 1 ? go() : v.addEventListener("canplay", go, {once:true}); };
-const syncVids = id => { for (const v of document.querySelectorAll("#homeReels video, #mediaReels video")) { const onPage = v.closest(".page")?.id === id; if (onPage && !REDUCED) { if (v.preload !== "auto") v.preload = "auto"; startVid(v); } else { v.pause(); if (REDUCED) v.removeAttribute("autoplay"); } } };
+document.addEventListener("click", e => { const b = e.target.closest(".vp"); if (!b) return; const v = b.parentElement.querySelector("video"); if (v.paused) { v.dataset.user = ""; startVid(v); } else { v.dataset.user = "paused"; v.pause(); } });
+document.addEventListener("play", e => { const b = e.target.parentElement?.querySelector?.(".vp"); if (b) { b.textContent = "❚❚"; b.setAttribute("aria-label","Pause video"); } }, true);
+document.addEventListener("pause", e => { const b = e.target.parentElement?.querySelector?.(".vp"); if (b) { b.textContent = "▶"; b.setAttribute("aria-label","Play video"); } }, true);
+const syncVids = id => { for (const v of document.querySelectorAll("#homeReels video, #mediaReels video")) { const onPage = v.closest(".page")?.id === id; if (onPage && !REDUCED && v.dataset.user !== "paused") { if (v.preload !== "auto") v.preload = "auto"; startVid(v); } else { v.pause(); if (REDUCED) v.removeAttribute("autoplay"); } } };
 if ($("videoGrid")) $("videoGrid").innerHTML = local.length || yt.length ? local.map(reel).join("") + yt.map(v => `<a class="vid" href="${esc(v.youtube)}">${fig(v.img, v.title).replace("</figure>", `<span class="pl"><span><svg><use href="#play"/></svg></span></span></figure>`)}<div class="t"><b>${esc(v.title)}</b><span class="mute">${esc(v.cat||"")}</span></div></a>`).join("")
  : ["Season highlights","Longhorn Shootout","Youth spring promo"].map(t => `<div class="vid">${fig("", "").replace("</figure>", `<span class="pl"><span><svg><use href="#play"/></svg></span></span></figure>`)}<div class="t"><b>${t}</b><span class="mute">Video coming soon</span></div></div>`).join("");
 
