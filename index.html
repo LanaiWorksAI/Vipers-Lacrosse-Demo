@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vipers Lacrosse Club · Austin, Texas</title>
+<meta name="claude:search" content="A multi-page website for Vipers Lacrosse Club, a boys lacrosse organization in Austin, Texas with a Vandegrift high school program and youth teams for grades 1 to 8. Visitors find program pages, a filterable schedule, news, a media gallery, an Instagram-style grid, sponsors and registration. Cinematic black, white and silver athletic design with condensed headlines.">
+<meta name="description" content="Vipers Lacrosse Club – boys lacrosse in Austin, Texas since 2009. Vandegrift high school lacrosse (THSLL Central District) and youth lacrosse for grades 1–8.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Brand: Vipers black, white and silver */
+:root{color-scheme:light dark;--blk:#0b0b0c;--blk2:#151517;--silver:#b8bdc3;--steel:#7d848c;--white:#fff;--bg:light-dark(#ffffff,#0e0e10);--alt:light-dark(#f1f2f3,#17171a);--ink:light-dark(#0b0b0c,#f2f3f4);--mute:light-dark(#5a5f66,#a6abb1);--line:light-dark(#dcdfe2,#2a2b2f);--card:light-dark(#ffffff,#161619)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Barlow Condensed',Barlow,sans-serif;font-weight:800;line-height:1.02;margin:0;text-transform:uppercase}
+h2{font-size:clamp(34px,5vw,56px)}h3{font-size:24px;line-height:1.08}
+p{margin:0 0 1em;max-width:68ch}a{color:inherit}img{display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border:2px solid currentColor;border-radius:2px;font:700 15px/1 Barlow,sans-serif;text-decoration:none;cursor:pointer;background:none;color:inherit;transition:background .2s,color .2s}
+.btn.solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}.btn.solid:hover{background:transparent;color:var(--ink)}
+.on-dark .btn.solid,.btn.white{background:#fff;color:#0b0b0c;border-color:#fff}.on-dark .btn.solid:hover,.btn.white:hover{background:transparent;color:#fff}
+.btn:hover{background:var(--ink);color:var(--bg)}.on-dark .btn:hover{background:#fff;color:#0b0b0c}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--steel);outline-offset:3px}
+html{scroll-padding-top:80px}.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="field" viewBox="0 0 600 330"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="592" height="322"/><line x1="300" y1="4" x2="300" y2="326"/><line x1="160" y1="4" x2="160" y2="326"/><line x1="440" y1="4" x2="440" y2="326"/><circle cx="90" cy="165" r="18"/><circle cx="510" cy="165" r="18"/><rect x="60" y="85" width="100" height="160"/><rect x="440" y="85" width="100" height="160"/><line x1="290" y1="165" x2="310" y2="165"/><path d="M300 155v20"/></g></symbol>
+ <symbol id="ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5v14l11-7z"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ================= HEADER ================= -->
+<style>
+.skip{position:absolute;left:-999px;top:8px;z-index:60;background:#fff;color:#000;padding:10px 14px}.skip:focus{left:8px}
+header.top{position:sticky;top:0;z-index:40;background:#0b0b0ce8;backdrop-filter:blur(10px);color:#fff;border-bottom:1px solid #ffffff1f}
+.top .wrap{display:flex;align-items:center;gap:16px;min-height:70px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.mark{width:50px;height:50px;flex:none;display:grid;place-items:center;border:2px solid var(--silver);border-radius:50%;font:800 26px/1 'Barlow Condensed',sans-serif;color:#fff;position:relative;overflow:hidden}
+.mark img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.mark.has-img{border:0}
+.brand b{display:block;font:800 23px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.brand small{display:block;font-size:12.5px;color:var(--silver)}
+nav.main ul{display:flex;list-style:none;margin:0;padding:0;gap:2px}
+nav.main a{display:block;padding:10px 11px;font-weight:600;font-size:15px;text-decoration:none;border-bottom:2px solid transparent}
+nav.main a:hover{color:var(--silver)}nav.main a[aria-current=page]{border-bottom-color:#fff}
+nav.main a.cta{background:#fff;color:#0b0b0c;border-radius:2px;margin-left:8px;padding:10px 16px;border:0}
+.menu-btn{display:none;min-height:44px;padding:0 14px;background:none;color:#fff;border:2px solid #ffffff59;border-radius:2px;font:700 15px Barlow,sans-serif}
+@media(max-width:1060px){.menu-btn{display:block}nav.main{position:absolute;top:100%;left:0;right:0;background:#0b0b0c;border-bottom:1px solid #ffffff26;display:none}nav.main.open{display:block}nav.main ul{flex-direction:column;padding:8px 16px 18px}nav.main a{padding:13px 6px;font-size:18px}nav.main a.cta{margin:10px 0 0;text-align:center}}
+@media(max-width:480px){.brand small{display:none}}
+</style>
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="#home" aria-label="Vipers Lacrosse home"><span class="mark" aria-hidden="true"><img src="img/logo.png" alt="" data-photo>V</span><span><b>Vipers Lacrosse</b><small>Austin, Texas · Est. 2009</small></span></a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+  <nav class="main" id="siteNav" aria-label="Main"><ul>
+   <li><a href="#home">Home</a></li>
+   <li><a href="#high-school">High School</a></li>
+   <li><a href="#youth">Youth</a></li>
+   <li><a href="#schedule">Schedule</a></li>
+   <li><a href="#news">News</a></li>
+   <li><a href="#media">Media</a></li>
+   <li><a href="#sponsors">Sponsors</a></li>
+   <li><a href="https://teamlocker.squadlocker.com/#/lockers/vipers-lacrosse-spirit-wear-and-gear-2034111">Store ↗</a></li>
+   <li><a href="#join" class="cta">Join the Vipers</a></li>
+  </ul></nav>
+ </div>
+</header>
+
+<main id="main">
+<style>
+.page{display:none}.page.on{display:block}
+.band{padding:clamp(60px,8vw,110px) 0}.band.alt{background:var(--alt)}
+.on-dark{background:var(--blk);color:#f2f3f4}.on-dark .mute,.on-dark .lede{color:#b3b8be}
+.lede{font-size:clamp(18px,2vw,21px);color:var(--mute)}
+.mute{color:var(--mute)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 30px;margin-bottom:38px}.head p{margin:0}
+.ph{position:relative;margin:0;overflow:hidden;background:#141416;color:#ffffff1c}
+.ph>svg{position:absolute;inset:10%;width:80%;height:80%}
+.ph img,.ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.ph figcaption{position:absolute;left:14px;bottom:10px;font-size:12.5px;color:#ffffff80}.ph.has-img figcaption{display:none}
+.tag{display:inline-flex;align-items:center;gap:6px;font:700 12.5px/1 Barlow,sans-serif;padding:6px 9px;border-radius:2px}
+.tag.hs{background:var(--ink);color:var(--bg)}.tag.youth{border:1.5px solid currentColor;padding:5px 8px}
+.tag.org{background:var(--alt);color:var(--ink)}
+.on-dark .tag.hs{background:#fff;color:#0b0b0c}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr))}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+.note{font-size:14px;color:var(--mute);border-left:3px solid var(--line);padding:2px 0 2px 12px;max-width:74ch}
+.pagehero{position:relative;background:var(--blk);color:#fff;overflow:hidden;min-height:clamp(320px,42vw,460px);display:flex;align-items:flex-end}
+.pagehero .ph{position:absolute;inset:0}
+.pagehero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0b0b0c33 0%,#0b0b0cd9 100%)}
+.pagehero .wrap{position:relative;z-index:1;padding-top:80px;padding-bottom:clamp(34px,5vw,56px);width:100%}
+.pagehero h1{font-size:clamp(48px,9vw,112px);line-height:.92}
+.pagehero p{font-size:clamp(17px,2vw,21px);color:#d3d6da;margin:16px 0 0;max-width:56ch}
+</style>
+
+<!-- ================= HOME ================= -->
+<section class="page" id="home" aria-label="Home">
+<style>
+.hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;color:#fff;background:var(--blk);overflow:hidden}
+.hero .ph{position:absolute;inset:0;background:var(--blk)}
+.hero .ph>svg{inset:6% 4%;width:92%;height:88%;color:#ffffff12;animation:drift 30s ease-in-out infinite alternate}
+@keyframes drift{to{transform:scale(1.08) translateX(-2%)}}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0b0c 30%,#0b0b0c00 62%),linear-gradient(180deg,#0b0b0c00 55%,#0b0b0c 100%)}
+.hero .ph img{left:auto;right:0;width:68%}
+@media(max-width:760px){.hero.has-video{min-height:100svh}.hero.has-video .ph img{display:none}.hero.has-video .ph::after{background:linear-gradient(180deg,#0b0b0c00 30%,#0b0b0cf2 66%)}.hero.has-video .wrap{padding-top:52svh}}
+@media(max-width:760px){.hero .ph img{width:100%;height:78vw;bottom:auto}.hero .ph::after{background:linear-gradient(180deg,#0b0b0c00 30vw,#0b0b0c 76vw)}.hero .wrap{padding-top:72vw}.hero{min-height:0}}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-top:120px;padding-bottom:clamp(36px,5vw,64px)}
+.hero .kick{font-weight:600;color:var(--silver);margin-bottom:14px}
+.hlogo{width:clamp(72px,8vw,104px);height:auto;margin-bottom:18px;box-shadow:0 0 0 2px #ffffff40;border-radius:50%}
+.hero h1{font-size:clamp(56px,11vw,150px);line-height:.86;max-width:12ch}
+.hero h1 i{font-style:italic;color:var(--silver)}
+.hero p.sub{font-size:clamp(18px,2vw,22px);color:#d6d9dc;max-width:46ch;margin:22px 0 0}
+.quick{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:clamp(30px,5vw,54px);border-top:1px solid #ffffff2e}
+.quick a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 16px 18px 0;text-decoration:none;font:800 clamp(17px,1.8vw,22px)/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;border-right:1px solid #ffffff1f;margin-right:16px}
+.quick a:last-child{border-right:0;margin-right:0}
+.quick svg{width:20px;height:20px;flex:none;transition:transform .2s}.quick a:hover svg{transform:translateX(4px)}
+@media(max-width:900px){.quick{grid-template-columns:1fr 1fr}.quick a{border-right:0;border-bottom:1px solid #ffffff1f;margin-right:16px}}
+.strip{background:#fff;color:#0b0b0c}
+.strip .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;padding-top:16px;padding-bottom:16px}
+.strip b{font:800 20px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase}
+.strip span{font-size:15px;color:#4b5057}
+.programs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.prog{position:relative;min-height:540px;display:flex;align-items:flex-end;color:#fff;text-decoration:none;overflow:hidden;background:#0b0b0c}
+.prog .ph{position:absolute;inset:0}
+.prog .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0b0b0c10 25%,#0b0b0cf2 100%)}
+.prog:hover .ph img{transform:scale(1.05)}
+.prog .t{position:relative;z-index:1;padding:clamp(22px,3vw,36px)}
+.prog h3{font-size:clamp(36px,4.4vw,56px);margin:10px 0 12px}
+.prog p{color:#d3d6da}
+.prog .go{display:inline-flex;align-items:center;gap:8px;font-weight:700}
+.prog .go svg{width:20px;height:20px;transition:transform .2s}.prog:hover .go svg{transform:translateX(5px)}
+.dev{margin-top:22px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:var(--card);border:1px solid var(--line)}
+.dev .ph{min-height:280px}.dev .t{padding:clamp(24px,3vw,40px);align-self:center}
+@media(max-width:820px){.programs,.dev{grid-template-columns:1fr}.prog{min-height:440px}}
+.events{display:grid;gap:0;border-top:2px solid var(--ink)}
+.ev{display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:18px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+.ev .d{font:800 34px/0.9 'Barlow Condensed',sans-serif;text-transform:uppercase}.ev .d small{display:block;font-size:15px;color:var(--mute);margin-top:4px}
+.ev b{display:block;font-size:18px}.ev .m{font-size:14.5px;color:var(--mute)}
+@media(max-width:600px){.ev{grid-template-columns:70px minmax(0,1fr)}.ev .tag{grid-column:2;justify-self:start}.ev .d{font-size:28px}}
+.ncard{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:transform .25s,border-color .25s}
+.ncard:hover{transform:translateY(-4px);border-color:var(--ink)}
+.ncard .ph{aspect-ratio:1/1}.ncard:hover .ph img{transform:scale(1.04)}
+.ncard .t{padding:20px 22px 24px;display:grid;gap:8px}
+.ncard>.tag,.ncard>.btn{align-self:flex-start}
+.ncard .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px;color:var(--mute)}
+.ncard h3{font-size:25px}
+.igrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.igrid a{position:relative;aspect-ratio:1;display:block;overflow:hidden;background:#141416;color:#fff;text-decoration:none}
+.igrid .ph{position:absolute;inset:0}
+.igrid .cap{position:absolute;inset:0;padding:16px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;background:linear-gradient(180deg,#0b0b0c00 30%,#0b0b0ce6);font-size:14px;line-height:1.35}
+.igrid .cap small{color:#b8bdc3}
+.igrid .cap{opacity:0;transition:opacity .25s}.igrid a:hover .cap,.igrid a:focus-visible .cap{opacity:1}
+@media(hover:none){.igrid .cap{opacity:1}}
+.clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.igrid a:hover img{transform:scale(1.06)}
+.igrid .icon{position:absolute;top:12px;right:12px;width:22px;height:22px;opacity:.8}
+@media(max-width:760px){.igrid{grid-template-columns:1fr 1fr}.igrid .cap{font-size:13px;padding:12px}}
+.joinband{position:relative;overflow:hidden}
+.joinband .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+@media(max-width:820px){.joinband .wrap{grid-template-columns:1fr}}
+.joinband h2{font-size:clamp(44px,7vw,92px);line-height:.9}
+.links3{display:grid;gap:10px}
+.links3 a{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border:1px solid #ffffff33;text-decoration:none;font-weight:700;font-size:17px}
+.links3 a:hover{background:#fff;color:#0b0b0c}
+.links3 svg{width:20px;height:20px}
+</style>
+<div class="hero">
+ <figure class="ph" aria-hidden="true">
+  <svg><use href="#field"/></svg>
+  <img src="img/p-hs-5-night.jpg" alt="" data-photo id="heroImg" style="object-position:60% 30%">
+  <video id="heroVid" muted loop playsinline preload="none" poster="img/p-hs-5-night.jpg" hidden></video>
+ </figure>
+ <div class="wrap">
+  <img src="img/logo.png" alt="Vandegrift Vipers logo" class="hlogo"><div class="kick">Vipers Lacrosse Club · Boys lacrosse, grades 1–12 · Austin, Texas</div>
+  <h1>One team. One mission. <i>No excuses.</i></h1>
+  <p class="sub">Home of Vandegrift Vipers high school lacrosse and Vipers youth lacrosse in the Four Points area of Austin since 2009.</p>
+  <nav class="quick" aria-label="Quick links">
+   <a href="#high-school">High school<svg><use href="#arrow"/></svg></a>
+   <a href="#youth">Youth<svg><use href="#arrow"/></svg></a>
+   <a href="#schedule">Schedules &amp; results<svg><use href="#arrow"/></svg></a>
+   <a href="#news">News<svg><use href="#arrow"/></svg></a>
+   <a href="#join">Join the Vipers<svg><use href="#arrow"/></svg></a>
+  </nav>
+ </div>
+</div>
+<div class="strip"><div class="wrap"><b>Longhorn Shootout champions</b><span>Six games over two days, December 2026. The 2027 varsity season opens February 11.</span></div></div>
+
+<div class="band">
+ <div class="wrap">
+  <div class="head rv"><h2>Two programs. One club.</h2><p class="lede">From first stick to senior night.</p></div>
+  <div class="programs">
+   <a class="prog rv" href="#high-school">
+    <figure class="ph"><svg aria-hidden="true"><use href="#field"/></svg><img src="img/p-hs-defense.jpg" alt="Vandegrift defenders in white jerseys sliding in front of their goalie" data-photo style="object-position:62% center"></figure>
+    <div class="t"><span class="tag hs" style="background:#fff;color:#0b0b0c">High school</span><h3>Vandegrift Vipers</h3><p>Varsity lacrosse in the Texas High School Lacrosse League, Central District Class B, plus a sixes team.</p><span class="go">High school program<svg><use href="#arrow"/></svg></span></div>
+   </a>
+   <a class="prog rv" href="#youth">
+    <figure class="ph"><svg aria-hidden="true"><use href="#field"/></svg><img src="img/p-youth-helmets.jpg" alt="Young Vipers players in helmets and pinstripe jerseys lined up on the field" data-photo style="object-position:65% center"></figure>
+    <div class="t"><span class="tag youth">Youth</span><h3>Vipers Youth</h3><p>Boys in 1st through 8th grade, from Bantam to Senior. Fall clinics and a spring season with up to 10 games.</p><span class="go">Youth program<svg><use href="#arrow"/></svg></span></div>
+   </a>
+  </div>
+  <div class="dev rv">
+   <figure class="ph"><svg aria-hidden="true"><use href="#field"/></svg><img src="img/p-youth-dodge.jpg" alt="A young Vipers player protecting the ball from a defender" data-photo></figure>
+   <div class="t"><span class="tag org">Player development</span><h3 style="font-size:clamp(30px,3.4vw,42px);margin:12px 0">Fall Ball, clinics &amp; camps</h3><p class="mute">Fall Ball is part of every Vipers season. Youth players can add fall clinics, and high school players train through the fall before spring practices begin.</p><a class="btn" href="#youth">Clinics &amp; development</a></div>
+  </div>
+ </div>
+</div>
+
+<div class="band alt">
+ <div class="wrap">
+  <div class="head rv"><h2>Coming up</h2><a class="btn" href="#schedule">Full schedule</a></div>
+  <div class="events rv" id="homeEvents"></div>
+ </div>
+</div>
+
+<div class="band">
+ <div class="wrap">
+  <div class="head rv"><h2>Latest news</h2><a class="btn" href="#news">All news</a></div>
+  <div class="grid" id="homeNews"></div>
+ </div>
+</div>
+
+<div class="band alt">
+ <div class="wrap">
+  <div class="head rv"><h2>Highlights</h2><a class="btn" href="#media">All media</a></div>
+  <div class="reels rv" id="homeReels"></div>
+ </div>
+</div>
+
+<div class="band on-dark">
+ <div class="wrap">
+  <div class="head rv"><h2>@viperslacrosse</h2><a class="btn white" href="https://www.instagram.com/viperslacrosse/"><svg width="18" height="18"><use href="#ig"/></svg>Follow on Instagram</a></div>
+  <div class="igrid rv" id="igGrid"></div>
+ </div>
+</div>
+
+<div class="band joinband">
+ <div class="wrap">
+  <div class="rv"><h2>Become a Viper.</h2><p class="lede" style="margin-top:18px">Youth registration for the 2026–27 spring season is open. Register once for Fall Ball and Spring.</p><a class="btn solid" href="#join">How to join</a></div>
+  <div class="links3 rv on-dark" style="padding:22px">
+   <a href="https://viperslax.sportngin.com/register/form/057566814">Register for 2026–27<svg><use href="#arrow"/></svg></a>
+   <a href="https://viperslax.sportngin.com/register/form/524553841">Join the mailing list<svg><use href="#arrow"/></svg></a>
+   <a href="https://vipers.ticketbud.com">Home game tickets<svg><use href="#arrow"/></svg></a>
+   <a href="https://teamlocker.squadlocker.com/#/lockers/vipers-lacrosse-spirit-wear-and-gear-2034111">Shop Vipers gear<svg><use href="#arrow"/></svg></a>
+  </div>
+ </div>
+</div>
+</section>
+
+<!-- ================= HIGH SCHOOL ================= -->
+<section class="page" id="high-school" aria-label="High school lacrosse">
+<style>
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink)}
+.facts div{padding:22px 18px 22px 0}
+.facts b{display:block;font:800 clamp(30px,3.6vw,46px)/1 'Barlow Condensed',sans-serif;text-transform:uppercase}
+.facts span{font-size:14.5px;color:var(--mute)}
+@media(max-width:760px){.facts{grid-template-columns:1fr 1fr}}
+.coaches{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
+.coach{border:1px solid var(--line);background:var(--card)}
+.coach .ph{aspect-ratio:1}
+.coach .t{padding:16px 18px}.coach b{display:block;font:800 22px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase}.coach span{font-size:14.5px;color:var(--mute)}
+.pos{display:block}
+.pos h3{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:14px}
+.pos h3 small{font:600 14px Barlow,sans-serif;color:var(--mute);text-transform:none}
+.players{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
+.pl{display:flex;align-items:center;gap:14px;padding:12px 14px;background:var(--card);border:1px solid var(--line)}
+.pl .n{font:800 32px/1 'Barlow Condensed',sans-serif;min-width:46px;color:var(--steel)}
+.pl b{display:block;font-weight:700}.pl span{font-size:13.5px;color:var(--mute)}
+.fields{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.fields a{display:flex;gap:14px;padding:20px;border:1px solid #ffffff2e;text-decoration:none}
+.fields a:hover{border-color:#fff}
+.fields svg{width:24px;height:24px;flex:none;margin-top:2px;color:var(--silver)}
+.fields b{display:block;font:800 22px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase}
+.fields span{font-size:15px;color:#b3b8be}
+</style>
+<div class="pagehero"><figure class="ph"><svg aria-hidden="true"><use href="#field"/></svg><img src="img/p-hs-faceoff.jpg" alt="" data-photo style="object-position:center 35%"></figure><div class="wrap"><span class="tag hs" style="background:#fff;color:#0b0b0c">High school</span><h1 style="margin-top:14px">Vandegrift Vipers</h1><p>Boys high school lacrosse for Vandegrift High School, competing in the Texas High School Lacrosse League.</p></div></div>
+<div class="band">
+ <div class="wrap">
+  <div class="facts rv">
+   <div><b>Class B</b><span>THSLL Central District, 2027</span></div>
+   <div><b>Feb 11</b><span>2027 season opener at Regents</span></div>
+   <div><b>2026</b><span>Varsity reached the state playoffs in Houston</span></div>
+   <div><b>Monroe</b><span>Home games at Monroe Stadium</span></div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:40px;margin-top:56px" class="rv">
+   <div><h2>The program</h2><p class="lede" style="margin-top:16px">The Vipers play a fall season and a spring THSLL season. Fall Ball runs about ten weeks in October through December and is required for every player except varsity football players.</p><p>Spring practices begin in January, with conference games through April and playoffs from late April into May. The 2026–27 team motto, chosen by the Class of 2027: <b>One team. One mission. No excuses.</b></p></div>
+   <div><h2>Teams</h2><div class="grid" style="margin-top:18px;grid-template-columns:1fr">
+    <div class="ncard" style="padding:22px"><span class="tag hs" style="justify-self:start">Varsity</span><h3 style="margin:10px 0 6px">Vandegrift Vipers</h3><p class="mute" style="margin:0 0 12px">THSLL Central District, Class B. Ten-game 2027 schedule.</p><a class="btn" href="https://thsll.org/team?id=61" style="justify-self:start">Official THSLL team page</a></div>
+    <div class="ncard" style="padding:22px"><span class="tag org" style="justify-self:start">Sixes</span><h3 style="margin:10px 0 6px">Vandegrift 6's Vipers</h3><p class="mute" style="margin:0 0 12px">THSLL Central District sixes team.</p><a class="btn" href="https://thsll.org/team?id=509" style="justify-self:start">Sixes team page</a></div>
+   </div></div>
+  </div>
+ </div>
+</div>
+<div class="band alt">
+ <div class="wrap">
+  <div class="head rv"><h2>Coaching staff</h2><p class="lede">2027 season</p></div>
+  <div class="coaches rv" id="coachGrid"></div>
+ </div>
+</div>
+<div class="band">
+ <div class="wrap">
+  <div class="head rv"><h2>2027 roster</h2><a class="btn" href="https://thsll.org/team?id=61">Roster on THSLL</a></div>
+  <div class="pos rv" id="rosterBox"></div>
+  <p class="note" style="margin-top:28px">Combined high school roster. THSLL is the official source if anything differs.</p>
+ </div>
+</div>
+<div class="band alt">
+ <div class="wrap">
+  <div class="head rv"><h2>Varsity schedule</h2><a class="btn" href="#schedule">Schedule &amp; results</a></div>
+  <div class="events rv" id="hsGames"></div>
+ </div>
+</div>
+<div class="band on-dark">
+ <div class="wrap">
+  <div class="head rv"><h2>Fields</h2><p class="lede">Tap for directions</p></div>
+  <div class="fields rv">
+   <a href="https://www.google.com/maps/search/?api=1&query=9500+McNeil+Drive+Austin+TX+78750"><svg><use href="#pin"/></svg><span><b>Monroe Stadium</b>9500 McNeil Drive, Austin, TX 78750 · Home</span></a>
+   <a href="https://www.google.com/maps/search/?api=1&query=15600+Lariat+Trail+Austin+TX+78734"><svg><use href="#pin"/></svg><span><b>Hudson Bend Middle School</b>15600 Lariat Trail, Austin, TX 78734</span></a>
+   <a href="https://www.google.com/maps/search/?api=1&query=2150+Cypress+Creek+Road+Cedar+Park+TX+78613"><svg><use href="#pin"/></svg><span><b>Cedar Park Stadium</b>2150 Cypress Creek Road, Cedar Park, TX 78613</span></a>
+  </div>
+ </div>
+</div>
+<div class="band">
+ <div class="wrap">
+  <div class="head rv"><h2>High school news</h2><a class="btn" href="#news">All news</a></div>
+  <div class="grid" id="hsNews"></div>
+ </div>
+</div>
+</section>
+
+<!-- ================= YOUTH ================= -->
+<section class="page" id="youth" aria-label="Youth lacrosse">
+<style>
+.divs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.div{background:var(--card);border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;gap:8px}
+.div .g{font-size:14px;font-weight:700;color:var(--mute)}
+.div h3{font-size:34px}
+.div .p{font:800 30px/1 'Barlow Condensed',sans-serif;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.div .p small{display:block;font:500 13.5px Barlow,sans-serif;color:var(--mute);margin-top:4px}
+@media(max-width:900px){.divs{grid-template-columns:1fr 1fr}}@media(max-width:480px){.divs{grid-template-columns:1fr}}
+.seasons{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+@media(max-width:760px){.seasons{grid-template-columns:1fr}}
+.season{padding:clamp(24px,3vw,36px);border:1px solid #ffffff2e}
+.season ul{padding-left:18px;margin:14px 0 0;display:grid;gap:6px;color:#d3d6da}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font:700 19px/1.3 Barlow,sans-serif}
+.faq summary::after{content:"+";font-size:26px;line-height:1;color:var(--mute);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding-bottom:18px;color:var(--mute)}
+</style>
+<div class="pagehero"><figure class="ph"><svg aria-hidden="true"><use href="#field"/></svg><img src="img/p-youth-fun.jpg" alt="" data-photo style="object-position:center 30%"></figure><div class="wrap"><span class="tag youth">Youth</span><h1 style="margin-top:14px">Vipers Youth Lacrosse</h1><p>Boys in 1st through 8th grade. Learn the game, make friends and grow into a Vandegrift Viper.</p><div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px"><a class="btn white" href="https://viperslax.sportngin.com/register/form/057566814">Register for spring</a><a class="btn" href="#join">Ask a question</a></div></div></div>
+<div class="band">
+ <div class="wrap">
+  <div class="head rv"><h2>Teams by grade</h2><p class="lede">2026–27 spring season</p></div>
+  <div class="divs rv">
+   <div class="div"><span class="g">1st &amp; 2nd grade</span><h3>Bantam</h3><p class="mute" style="margin:0">First sticks, fundamentals and fun.</p></div>
+   <div class="div"><span class="g">3rd &amp; 4th grade</span><h3>Lightning</h3><p class="mute" style="margin:0">Building skills and team play.</p></div>
+   <div class="div"><span class="g">5th &amp; 6th grade</span><h3>Junior</h3><p class="mute" style="margin:0">Includes professional coaching.</p></div>
+   <div class="div"><span class="g">7th &amp; 8th grade</span><h3>Senior</h3><p class="mute" style="margin:0">Includes professional coaching. The bridge to high school.</p></div>
+  </div>
+  <p class="note rv" style="margin-top:24px">Fees and payment plans are listed on the registration page. All information is subject to change; questions go to communications@viperslax.net.</p>
+ </div>
+</div>
+<div class="band on-dark">
+ <div class="wrap">
+  <div class="head rv"><h2>How the year works</h2></div>
+  <div class="seasons rv">
+   <div class="season"><span class="tag youth">Fall</span><h3 style="font-size:34px;margin-top:12px">Fall Ball &amp; clinics</h3><ul><li>Optional fall clinics added to spring registration</li><li>Indoor and outdoor skill sessions focused on fundamentals</li><li>A great first look at lacrosse for new players</li></ul></div>
+   <div class="season"><span class="tag hs">Spring</span><h3 style="font-size:34px;margin-top:12px">Spring season</h3><ul><li>Two practices a week</li><li>Up to 10 games, mid-February to mid-April</li><li>Uniform package and yard sign included</li><li>Practice and game schedules released in January</li></ul></div>
+  </div>
+ </div>
+</div>
+<div class="band">
+ <div class="wrap">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:48px">
+   <div class="rv"><h2>Register in three steps</h2>
+    <ol style="padding-left:20px;margin:22px 0 0;display:grid;gap:14px;font-size:17px">
+     <li><b>Get a USA Lacrosse membership.</b> Each player needs their own confirmation number.</li>
+     <li><b>Register on SportsEngine.</b> One registration covers Fall Ball and Spring.</li>
+     <li><b>Order uniforms by November 10</b> to choose a jersey number. Extras after that are limited.</li>
+    </ol>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:26px"><a class="btn solid" href="https://viperslax.sportngin.com/register/form/057566814">Register now</a><a class="btn" href="https://www.usalacrosse.com/membership">USA Lacrosse membership</a></div>
+   </div>
+   <div class="rv"><h2>Youth leadership</h2>
+    <div class="coaches" style="margin-top:22px;grid-template-columns:1fr 1fr">
+     <div class="coach"><div class="t"><b>Seth Baker</b><span>VP Youth</span></div></div>
+     <div class="coach"><div class="t"><b>Ted Williams</b><span>VP Youth</span></div></div>
+     <div class="coach" style="grid-column:1/-1"><div class="t"><b>Tyler Browne</b><span>Program Director and Head Coach</span></div></div>
+    </div>
+    <p class="note" style="margin-top:18px">Team coaches for each grade are announced with the spring schedules in January.</p>
+   </div>
+  </div>
+ </div>
+</div>
+<div class="band on-dark">
+ <div class="wrap">
+  <style>.yr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,4vw,56px);align-items:center}.yr .pics{display:grid;grid-template-columns:1fr 1fr;gap:10px}.yr .pics .ph{aspect-ratio:4/5}.yr .pics .ph:last-child{margin-top:40px}@media(max-width:820px){.yr{grid-template-columns:1fr}}</style>
+  <div class="yr">
+   <div class="rv"><span class="tag youth">Year-round</span><h2 style="margin-top:14px">Vipers in spring. Club players all summer.</h2><p class="lede" style="margin-top:18px">A lot of Vipers keep playing after the spring season ends, suiting up for travel club teams like Stangs Austin and Dogs in the summer and fall.</p><p class="mute">They come back every spring as Vipers, sharper and more confident. Club ball is optional, and it's a great way for players who love the game to see more of it.</p><a class="btn white" href="#article-austin-authentic" style="margin-top:6px">Vipers at the Austin Authentic</a></div>
+   <div class="pics rv">
+    <figure class="ph"><img src="img/p-club-stangs.jpg" alt="Three Vipers players in orange and white Stangs club uniforms at a summer tournament" data-photo style="object-position:center 40%"></figure>
+    <figure class="ph"><img src="img/p-club-dogs.jpg" alt="Four Vipers players in Dogs and Stangs club jerseys at a tournament" data-photo style="object-position:center 40%"></figure>
+   </div>
+  </div>
+ </div>
+</div>
+
+<div class="band alt">
+ <div class="wrap">
+  <div class="head rv"><h2>Parent FAQ</h2></div>
+  <div class="faq rv" id="faq"></div>
+ </div>
+</div>
+<div class="band">
+ <div class="wrap">
+  <div class="head rv"><h2>Youth news</h2><a class="btn" href="#news">All news</a></div>
+  <div class="grid" id="youthNews"></div>
+ </div>
+</div>
+</section>
+
+<!-- ================= SCHEDULE ================= -->
+<section class="page" id="schedule" aria-label="Schedule and results">
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:22px;margin-bottom:28px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.seg span{font-size:13.5px;font-weight:700;color:var(--mute);margin-right:4px}
+.seg button{min-height:42px;padding:0 15px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Barlow,sans-serif;cursor:pointer;border-radius:2px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.games{display:grid;gap:12px}
+.game{display:grid;grid-template-columns:110px minmax(0,1fr) minmax(0,220px) 110px;gap:18px;align-items:center;padding:18px 20px;background:var(--card);border:1px solid var(--line)}
+.game .d b{display:block;font:800 26px/1 'Barlow Condensed',sans-serif;text-transform:uppercase}.game .d span{font-size:14px;color:var(--mute)}
+.game .o b{display:block;font-size:18px}.game .o .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.game .l{font-size:14.5px;color:var(--mute)}.game .l a{color:inherit}
+.game .s{text-align:right;font:800 24px/1 'Barlow Condensed',sans-serif;text-transform:uppercase}
+.game .s.up{font:600 14px Barlow,sans-serif;color:var(--mute)}
+@media(max-width:760px){.game{grid-template-columns:86px minmax(0,1fr);gap:8px 14px}.game .l{grid-column:2}.game .s{grid-column:2;text-align:left}}
+.empty{border:2px dashed var(--line);padding:clamp(26px,4vw,44px)}
+</style>
+<div class="pagehero"><figure class="ph"><svg aria-hidden="true"><use href="#field"/></svg><img src="img/p-hs-faceoff-day.jpg" alt="" data-photo style="object-position:center 40%"></figure><div class="wrap"><h1>Schedule &amp; results</h1><p>High school and youth games in one place. THSLL is the official source for high school times and scores.</p></div></div>
+<div class="band">
+ <div class="wrap">
+  <div class="filters" role="group" aria-label="Filter games">
+   <div class="seg" data-f="prog"><span>Program</span><button data-v="all" aria-pressed="true">All</button><button data-v="hs" aria-pressed="false">High school</button><button data-v="youth" aria-pressed="false">Youth</button></div>
+   <div class="seg" data-f="team"><span>Team</span><button data-v="all" aria-pressed="true">All</button><button data-v="Varsity" aria-pressed="false">Varsity</button><button data-v="Sixes" aria-pressed="false">Sixes</button></div>
+   <div class="seg" data-f="when"><span>Show</span><button data-v="up" aria-pressed="true">Upcoming</button><button data-v="past" aria-pressed="false">Results</button><button data-v="all" aria-pressed="false">All</button></div>
+  </div>
+  <div class="games" id="gameList" aria-live="polite"></div>
+  <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:30px"><a class="btn" href="https://thsll.org/team?id=61">THSLL varsity page</a><a class="btn" href="https://thsll.org">THSLL standings &amp; scores</a><a class="btn" href="https://vipers.ticketbud.com">Home game tickets</a></div>
+ </div>
+</div>
+</section>
+
+<!-- ================= NEWS ================= -->
+<section class="page" id="news" aria-label="News">
+<style>
+.lead{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:0;background:var(--card);border:1px solid var(--line);text-decoration:none;margin-bottom:30px}
+.lead .ph{min-height:380px}.lead .t{padding:clamp(24px,3vw,44px);align-self:center;display:grid;gap:12px}
+.lead h3{font-size:clamp(34px,4vw,52px)}
+@media(max-width:820px){.lead{grid-template-columns:1fr}.lead .ph{min-height:240px}}
+.cats{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:30px}
+</style>
+<div class="pagehero"><figure class="ph"><svg aria-hidden="true"><use href="#field"/></svg><img src="img/p-hs-team-celebrate.jpg" alt="" data-photo style="object-position:center 40%"></figure><div class="wrap"><h1>News</h1><p>Results, achievements and announcements from across the Vipers.</p></div></div>
+<div class="band">
+ <div class="wrap">
+  <div class="seg cats" id="newsCats" role="group" aria-label="Filter news by category"></div>
+  <div id="newsLead"></div>
+  <div class="grid" id="newsGrid"></div>
+ </div>
+</div>
+</section>
+
+<!-- ================= ARTICLE ================= -->
+<section class="page" id="article" aria-label="Article">
+<style>
+.art .ph{aspect-ratio:21/9;max-height:560px}
+.art .body{max-width:760px;margin:0 auto;padding:clamp(34px,5vw,60px) clamp(16px,4vw,40px)}
+.art h1{font-size:clamp(40px,6vw,76px);margin:14px 0 16px}
+.art .body p{font-size:18.5px;line-height:1.7}
+</style>
+<article class="art" id="artBox"></article>
+<div class="band alt"><div class="wrap"><div class="head"><h2>More news</h2><a class="btn" href="#news">All news</a></div><div class="grid" id="artMore"></div></div></div>
+</section>
+
+<!-- ================= MEDIA ================= -->
+<section class="page" id="media" aria-label="Media">
+<style>
+.gallery{columns:3 280px;column-gap:10px}
+.gallery button{display:block;width:100%;margin:0 0 10px;padding:0;border:0;background:none;cursor:zoom-in;break-inside:avoid}
+.gallery .ph{aspect-ratio:var(--r,4/3)}
+.gallery button:hover img{transform:scale(1.04)}
+.videos{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+.vid{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line)}
+.reels{display:grid;gap:16px;grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.reels{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.reel video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#0b0b0c}
+.reel .t{padding:12px 2px}.reel b{display:block;font:800 22px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase}.reel span{font-size:13.5px;color:var(--mute)}
+.vid .ph{aspect-ratio:16/9}
+.vid .pl{position:absolute;inset:0;display:grid;place-items:center;z-index:1}
+.vid .pl span{width:68px;height:68px;border-radius:50%;background:#ffffffe6;color:#0b0b0c;display:grid;place-items:center;transition:transform .2s}
+.vid:hover .pl span{transform:scale(1.1)}
+.vid .pl svg{width:30px;height:30px;margin-left:4px}
+.vid .t{padding:16px 18px}.vid b{display:block;font:800 22px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase}
+.mtop{padding:clamp(40px,5vw,64px) 0}
+.mtop h1{font-size:clamp(54px,9vw,112px);line-height:.9}
+.mreels{display:grid;gap:12px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.mreels figure{margin:0;position:relative}
+.mreels video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#151517}
+.mreels figcaption{padding:10px 2px 0;font:800 20px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase}
+.mreels figcaption small{display:block;font:500 13px Barlow,sans-serif;color:#a6abb1;text-transform:none;margin-top:3px}
+@media(max-width:760px){.mreels{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.feed{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.post{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line)}
+.post .pimg{display:block}.post .ph{aspect-ratio:4/5}.post .pimg:hover img{transform:scale(1.03)}
+.post .pb{padding:16px 18px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.ph-head{display:flex;align-items:center;gap:10px}.ph-head img{border-radius:50%}
+.ph-head b{display:block;font-size:15px}.ph-head small{display:block;font-size:13px;color:var(--mute)}
+.post p{margin:0;font-size:15px;line-height:1.5}
+.post .more{margin-top:auto;font-weight:700;font-size:14.5px;text-decoration:none}.post .more:hover{text-decoration:underline}
+.lb{position:fixed;inset:0;z-index:80;background:#000000eb;display:none;align-items:center;justify-content:center;padding:20px}
+.lb.on{display:flex}.lb img{max-width:100%;max-height:84vh;object-fit:contain}
+.lb button{position:absolute;min-height:48px;min-width:48px;background:#ffffff1f;color:#fff;border:0;font:700 16px Barlow,sans-serif;cursor:pointer}
+.lb .x{top:14px;right:14px}.lb .pv{left:14px;top:50%}.lb .nx{right:14px;top:50%}
+.lb p{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#d3d6da;margin:0 auto}
+</style>
+<div class="mtop on-dark">
+ <div class="wrap">
+  <div class="head"><h1>Media</h1><p class="lede">Highlights, Instagram and game photography</p></div>
+  <div class="mreels" id="mediaReels"></div>
+ </div>
+</div>
+<div class="band alt">
+ <div class="wrap">
+  <div class="head"><h2>From Instagram</h2><a class="btn" href="https://www.instagram.com/viperslacrosse/"><svg width="18" height="18"><use href="#ig"/></svg>@viperslacrosse</a></div>
+  <div class="feed" id="igFeed"></div>
+ </div>
+</div>
+<div class="band">
+ <div class="wrap">
+  <style>.pg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,4vw,56px);align-items:center}.pg .stack{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:1fr 1fr;gap:10px;aspect-ratio:5/4}.pg .stack .ph:first-child{grid-row:1/3}.pg .soon{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:2px dashed var(--line);color:var(--mute);font-weight:700}.demo{margin-top:24px;padding:16px 18px;border:2px dashed var(--steel);background:var(--alt);font-size:14.5px;max-width:60ch}.demo b{display:block;margin-bottom:4px}@media(max-width:820px){.pg{grid-template-columns:1fr}}</style>
+  <div class="pg">
+   <div>
+    <span class="tag org">Game photography</span>
+    <h2 style="margin:14px 0 16px">Full game galleries</h2>
+    <p class="lede">Every home game and tournament, shot by our team photographer. Browse full galleries and download or order prints of your player.</p>
+    <p class="mute" id="pgCredit"></p>
+    <div id="pgAction"></div>
+    <div class="demo" role="note"><b>Demo note</b>This is a stand-in for the photographer's page. Once we have their gallery link (SmugMug, Pixieset, ShootProof or similar), add the name and link in the PHOTOGRAPHER setting and this button goes live. The photos on the right are placeholders from our own shots.</div>
+   </div>
+   <div class="stack" aria-hidden="true">
+    <figure class="ph"><img src="img/p-hs-groundball.jpg" alt="" data-photo style="object-position:55% center"></figure>
+    <figure class="ph"><img src="img/p-hs-faceoff-focus.jpg" alt="" data-photo></figure>
+    <figure class="ph"><img src="img/p-hs-black-dodge.jpg" alt="" data-photo></figure>
+   </div>
+  </div>
+ </div>
+</div>
+</section>
+
+<!-- ================= SPONSORS ================= -->
+<section class="page" id="sponsors" aria-label="Sponsors">
+<style>
+.logos{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))}
+.logos a,.logos div{aspect-ratio:3/2;display:grid;place-items:center;background:var(--card);border:1px solid var(--line);padding:18px;text-align:center;text-decoration:none;color:var(--mute);font-size:14px}
+.logos a:hover{border-color:var(--ink)}.logos img{max-width:85%;max-height:75%;object-fit:contain}
+.logos div{border-style:dashed}
+.tiers{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.tier{padding:26px;border:1px solid #ffffff2e}
+.tier h3{font-size:32px;margin-bottom:10px}
+</style>
+<div class="pagehero"><figure class="ph"><svg aria-hidden="true"><use href="#field"/></svg><img src="img/p-hs-anthem.jpg" alt="" data-photo style="object-position:center 72%"></figure><div class="wrap"><h1>Sponsors &amp; community</h1><p>Vipers Lacrosse is powered by families, local businesses and restaurants across Four Points.</p></div></div>
+<div class="band">
+ <div class="wrap">
+  <div class="head"><h2>Corporate sponsors</h2><p class="lede">Thank you for supporting the Vipers</p></div>
+  <div class="logos" id="logoGrid"></div>
+ </div>
+</div>
+<div class="band on-dark">
+ <div class="wrap">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:44px;align-items:start">
+   <div><h2>The Man Up Club</h2><p class="lede" style="margin-top:18px">In lacrosse, a man-up opportunity is when your best players step forward. The Man Up Club recognizes the families, companies and restaurants who make the most generous commitments to the Vipers.</p><p class="mute">Top-level members receive special Man Up Club gear. Donors at the MVP and Lax to the Max levels get into every home game free all season.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:20px"><a class="btn white" href="https://tinyurl.com/VipersDonate27">Join the Man Up Club</a><a class="btn" href="#join">Contact us</a></div></div>
+   <div class="tiers">
+    <div class="tier"><span class="tag hs">Family</span><h3 style="margin-top:12px">Families</h3><p class="mute" style="margin:0">Give at any level and help keep fees within reach for every player.</p></div>
+    <div class="tier"><span class="tag hs">Business</span><h3 style="margin-top:12px">Corporate</h3><p class="mute" style="margin:0">Logo placement on this site and recognition across the season. Corporate matching is supported.</p></div>
+    <div class="tier"><span class="tag hs">Local</span><h3 style="margin-top:12px">Restaurants</h3><p class="mute" style="margin:0">Spirit nights and partnerships that bring the Vipers family together.</p></div>
+   </div>
+  </div>
+ </div>
+</div>
+</section>
+
+<!-- ================= JOIN / CONTACT ================= -->
+<section class="page" id="join" aria-label="Join and contact">
+<style>
+.paths{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))}
+.path{display:flex;flex-direction:column;gap:10px;padding:26px;background:var(--card);border:1px solid var(--line)}
+.path h3{font-size:30px}.path .btn{margin-top:auto;align-self:flex-start}
+.team{display:grid;gap:30px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.team h3{font-size:20px;color:var(--mute);margin-bottom:10px}
+.team ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.team li b{display:block}.team li span{font-size:14.5px;color:var(--mute)}
+form.f{display:grid;gap:14px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+form.f .full{grid-column:1/-1}
+form.f label{display:grid;gap:6px;font-weight:600;font-size:15px}
+form.f input,form.f select,form.f textarea{font:inherit;font-size:16px;min-height:48px;padding:11px 13px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:2px}
+form.f textarea{min-height:130px;resize:vertical}
+@media(max-width:600px){form.f{grid-template-columns:1fr}}
+.out{display:none;margin-top:16px;padding:20px;background:var(--alt);border:1px solid var(--line)}.out.on{display:block}
+.out pre{white-space:pre-wrap;font:inherit;font-size:15px;margin:10px 0 14px}
+</style>
+<div class="pagehero"><figure class="ph"><svg aria-hidden="true"><use href="#field"/></svg><img src="img/p-youth-medals.jpg" alt="" data-photo style="object-position:center 40%"></figure><div class="wrap"><h1>Join the Vipers</h1><p>Registration, tickets, gear and how to reach the club.</p></div></div>
+<div class="band">
+ <div class="wrap">
+  <div class="paths">
+   <div class="path rv"><span class="tag youth" style="align-self:flex-start">Youth · 1st–8th</span><h3>Register a youth player</h3><p class="mute">2026–27 registration is open. One sign-up covers Fall Ball and Spring.</p><a class="btn solid" href="https://viperslax.sportngin.com/register/form/057566814">Register</a></div>
+   <div class="path rv"><span class="tag hs" style="align-self:flex-start">High school</span><h3>Vandegrift players</h3><p class="mute">High school registration for 2026–27 is closed. Join the mailing list to hear when the next season opens.</p><a class="btn" href="https://viperslax.sportngin.com/register/form/524553841">Join mailing list</a></div>
+   <div class="path rv"><span class="tag org" style="align-self:flex-start">Home games</span><h3>Game tickets</h3><p class="mute">Tickets are required for high school home games. Children and students get in free.</p><a class="btn" href="https://vipers.ticketbud.com">Get tickets</a></div>
+   <div class="path rv"><span class="tag org" style="align-self:flex-start">Gear</span><h3>Vipers store</h3><p class="mute">Spirit wear and gear from the official team locker.</p><a class="btn" href="https://teamlocker.squadlocker.com/#/lockers/vipers-lacrosse-spirit-wear-and-gear-2034111">Shop</a></div>
+  </div>
+ </div>
+</div>
+<div class="band alt">
+ <div class="wrap">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:48px;align-items:start">
+   <div><h2>Contact the club</h2><p class="lede" style="margin-top:16px">Questions about registration, teams or sponsorship go to <a href="mailto:communications@viperslax.net">communications@viperslax.net</a>.</p>
+    <form class="f" id="contactForm" novalidate>
+     <label>Your name<input id="f1" name="Name" required autocomplete="name"></label>
+     <label>Email<input id="f2" name="Email" type="email" required autocomplete="email"></label>
+     <label class="full">Topic<select id="f3" name="Topic"><option>Youth registration</option><option>High school program</option><option>Sponsorship or Man Up Club</option><option>Volunteering</option><option>Something else</option></select></label>
+     <label class="full">Player grade (optional)<input id="f4" name="Player grade"></label>
+     <label class="full">Message<textarea id="f5" name="Message" required></textarea></label>
+     <div class="full"><button class="btn solid" type="submit">Prepare my email</button></div>
+    </form>
+    <div class="out" id="contactOut" role="status" aria-live="polite"></div>
+   </div>
+   <div><h2>Club leadership</h2><div class="team" style="margin-top:24px" id="leaders"></div></div>
+  </div>
+ </div>
+</div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<style>
+footer{background:var(--blk);color:#b3b8be;padding:64px 0 34px}
+footer .cols{display:grid;gap:30px;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr))}
+footer b.n{display:block;color:#fff;font:800 34px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;margin-bottom:12px}
+footer h4{margin:0 0 12px;color:#fff;font-size:15px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+footer a{text-decoration:none}footer a:hover{color:#fff;text-decoration:underline}
+footer .fine{margin-top:44px;padding-top:20px;border-top:1px solid #ffffff1f;font-size:13.5px}
+@media(max-width:820px){footer .cols{grid-template-columns:1fr 1fr}footer .cols>div:first-child{grid-column:1/-1}}
+</style>
+<footer>
+ <div class="wrap">
+  <div class="cols">
+   <div><img src="img/logo.png" alt="Vandegrift Vipers logo" width="96" height="96" style="margin-bottom:16px"><b class="n">Vipers Lacrosse</b><p>Boys lacrosse for grades 1–12 in the Four Points area of Austin, Texas. Home of Vandegrift Vipers high school lacrosse. Est. 2009.</p><p><a href="mailto:communications@viperslax.net">communications@viperslax.net</a></p><p><a href="https://www.instagram.com/viperslacrosse/">Instagram @viperslacrosse</a></p></div>
+   <div><h4>Programs</h4><ul><li><a href="#high-school">High school</a></li><li><a href="#youth">Youth</a></li><li><a href="#schedule">Schedules</a></li><li><a href="#news">News</a></li><li><a href="#media">Media</a></li></ul></div>
+   <div><h4>Get involved</h4><ul><li><a href="#join">Registration</a></li><li><a href="#sponsors">Sponsors</a></li><li><a href="https://tinyurl.com/VipersDonate27">Donate</a></li><li><a href="https://vipers.ticketbud.com">Game tickets</a></li><li><a href="https://teamlocker.squadlocker.com/#/lockers/vipers-lacrosse-spirit-wear-and-gear-2034111">Store</a></li></ul></div>
+   <div><h4>Leagues</h4><ul><li><a href="https://thsll.org">Texas High School Lacrosse League</a></li><li><a href="https://thsll.org/team?id=61">Vandegrift on THSLL</a></li><li><a href="https://www.usalacrosse.com">USA Lacrosse</a></li></ul></div>
+  </div>
+  <div class="fine">© Vipers Lacrosse Club, Austin, Texas.</div>
+ </div>
+</footer>
+
+<script>
+{
+/* =========================================================================
+   SITE CONTENT — everything below can be edited without touching the layout.
+   Photos: drop files into img/ using the names in the page (hero.jpg,
+   program-hs.jpg, program-youth.jpg, development.jpg, hs-hero.jpg, ...).
+   Hero video: set HERO_VIDEO to a file such as "video/hero.mp4".
+   Each item that takes a photo has an img field: "img/your-file.jpg".
+   ========================================================================= */
+
+const HERO_VIDEO = "video/hero-loop.mp4"; /* plays on phones; desktop shows the hero photo */
+
+/* News. pos (optional) moves the photo inside its frame, e.g. "center 10%" shows more of the top.
+   cat: High School | Youth | Game Recaps | Player Highlights | Events | Announcements | Camps & Clinics
+   prog: hs | youth | org  (sets the colour tag) */
+const NEWS = [
+ {id:"longhorn-shootout-champions", date:"2026-12-06", cat:"Game Recaps", prog:"hs", title:"Vipers win the Longhorn Shootout",
+  summary:"Two days, six games and a gold medal to close out the fall.", img:"img/ig/DgoVZDfOX3Z.jpg",
+  body:["The Vipers closed out their fall season by winning the Longhorn Shootout: six games over two days and a championship to bring home.","The team celebrated the title with Vipers families at the holiday party the following weekend. The 2027 varsity season opens February 11 at Regents School of Austin."],
+  src:"Vipers Lacrosse on Instagram"},
+ {id:"team-motto-2027", date:"2026-12-04", cat:"Announcements", prog:"org", title:"One team. One mission. No excuses.",
+  summary:"The 2026–27 team motto, chosen by the Class of 2027 seniors.", img:"img/ig/DgjKBirOE2z.jpg", pos:"center 8%",
+  body:["Our 2026–27 Vipers Lacrosse motto was chosen by the Class of 2027 seniors and embraced by every Viper.","From kindergarten to senior year, the whole club is united by the same mindset: every practice, every game, every opportunity. All Vipers. Locked in."],
+  src:"Vipers Lacrosse on Instagram"},
+ {id:"austin-authentic", date:"2026-12-14", cat:"Player Highlights", prog:"org", title:"Vipers shine at the Austin Authentic",
+  summary:"Two teams featuring Vipers players went undefeated and won their championships.", img:"img/ig/Dg7vJgKlJK7.jpg", pos:"center 4%",
+  body:["Vipers players represented the club well at the Austin Authentic. The 2030 Stangs Austin team, with Austin Spradley and Cruz Wadsworth, and the Northstar high school team, with Hudson Baker, Aiden Esquivel and Jett Wadsworth, both went undefeated all weekend and won their championships.","Younger Vipers from the 2032 and 2033 classes also competed at the event."],
+  src:"Vipers Lacrosse on Instagram"},
+ {id:"texas-thrive-2028-29", date:"2026-11-15", cat:"Youth", prog:"youth", title:"28/29 champions at Texas Thrive",
+  summary:"Wet, cold and undefeated all weekend.", img:"img/ig/DfxUQtmJhwt.jpg",
+  body:["Lots of Vipers played at Texas Thrive, and our 28/29 group came home champions. It was wet and cold, but they delivered and went undefeated all weekend."],
+  src:"Vipers Lacrosse on Instagram"},
+ {id:"youth-registration-deadline", date:"2026-11-08", cat:"Announcements", prog:"youth", title:"Youth spring registration: November 10 uniform deadline",
+  summary:"Register by November 10 to choose a jersey number and reserve a spot on a spring team.", img:"img/ig/DffmQvapXOo.jpg",
+  body:["Register by November 10 to give your player the best chance of getting their requested jersey number and to reserve a spot on a Spring Youth Vipers team.","Extras will be available after that date, but sizes and quantities will be limited and numbers can't be chosen."],
+  src:"Vipers Lacrosse on Instagram and the 2026–27 registration page"},
+ {id:"halloween-stick-switch", date:"2026-10-22", cat:"Events", prog:"org", title:"Halloween Stick Switch with the Lady Vipers",
+  summary:"Great costumes, lots of laughs and even better memories.", img:"img/ig/DezWQn6EeO_.jpg",
+  body:["The annual Halloween Stick Switch game with the Lady Vipers brought great costumes, lots of laughs and even better memories. Thank you to everyone who grabbed Torchy's Tacos and supported the club."],
+  src:"Vipers Lacrosse on Instagram"},
+ {id:"texas-draw-2028s", date:"2026-05-31", cat:"Player Highlights", prog:"org", title:"2028s win the Texas Draw",
+  summary:"Congratulations to our Class of 2028 players.", img:"img/ig/DZA3nJqJAIM.jpg",
+  body:["Congratulations to our 2028s for winning the Texas Draw."], src:"Vipers Lacrosse on Instagram"}
+];
+
+/* Games. date as YYYY-MM-DD. prog: hs | youth. team: Varsity | Sixes | youth team name.
+   us: our score, them: their score (leave out until final). */
+const GAMES = [
+ {date:"2026-02-07",time:"10:00 AM",prog:"hs",team:"Varsity",opp:"Westlake",ha:"Away",loc:"",type:"Class A district",us:8,them:21},
+ {date:"2026-02-18",time:"6:30 PM",prog:"hs",team:"Varsity",opp:"Vista Ridge",ha:"Home",loc:"",type:"Non-district",us:15,them:8},
+ {date:"2026-02-21",time:"12:00 PM",prog:"hs",team:"Varsity",opp:"Alamo Heights",ha:"Away",loc:"",type:"Non-district",us:13,them:17},
+ {date:"2026-02-28",time:"1:00 PM",prog:"hs",team:"Varsity",opp:"Memorial",ha:"Home",loc:"",type:"Non-district",us:13,them:18},
+ {date:"2026-03-07",time:"11:00 AM",prog:"hs",team:"Varsity",opp:"Anderson",ha:"Home",loc:"",type:"Non-district",us:7,them:9},
+ {date:"2026-03-11",time:"6:30 PM",prog:"hs",team:"Varsity",opp:"Lake Travis",ha:"Home",loc:"",type:"Class A district",us:3,them:20},
+ {date:"2026-03-28",time:"12:00 PM",prog:"hs",team:"Varsity",opp:"McKinney",ha:"Away",loc:"",type:"Non-district",us:12,them:7},
+ {date:"2026-03-29",time:"1:00 PM",prog:"hs",team:"Varsity",opp:"Rockwall",ha:"Away",loc:"",type:"Non-district",us:11,them:17},
+ {date:"2026-04-02",time:"6:30 PM",prog:"hs",team:"Varsity",opp:"TMI Episcopal",ha:"Home",loc:"",type:"Class A district",us:5,them:9},
+ {date:"2026-04-11",time:"6:30 PM",prog:"hs",team:"Varsity",opp:"Dripping Springs",ha:"Away",loc:"",type:"Class A district",us:4,them:16},
+ {date:"2026-04-14",time:"8:00 PM",prog:"hs",team:"Varsity",opp:"Regents School of Austin",ha:"Home",loc:"",type:"Non-district",us:8,them:2},
+ {date:"2026-04-17",time:"8:15 PM",prog:"hs",team:"Varsity",opp:"Austin",ha:"Away",loc:"",type:"Class A district",us:5,them:12},
+ {date:"2027-02-11",time:"7:00 PM",prog:"hs",team:"Varsity",opp:"Regents School of Austin",ha:"Away",loc:"Regents Main Field",type:"Non-district"},
+ {date:"2027-02-21",time:"1:00 PM",prog:"hs",team:"Varsity",opp:"Smithson Valley",ha:"Home",loc:"Monroe Stadium",type:"Class B district"},
+ {date:"2027-02-25",time:"6:00 PM",prog:"hs",team:"Varsity",opp:"Westlake B",ha:"Home",loc:"Monroe Stadium",type:"Class B district"},
+ {date:"2027-03-05",time:"8:00 PM",prog:"hs",team:"Varsity",opp:"Anderson",ha:"Away",loc:"AISD House Park",type:"Class B district"},
+ {date:"2027-03-09",time:"7:00 PM",prog:"hs",team:"Varsity",opp:"Dripping Springs",ha:"Home",loc:"Hudson Bend Middle School",type:"Non-district"},
+ {date:"2027-04-02",time:"6:30 PM",prog:"hs",team:"Varsity",opp:"Georgetown",ha:"Home",loc:"Monroe Stadium",type:"Class B district"},
+ {date:"2027-04-10",time:"1:00 PM",prog:"hs",team:"Varsity",opp:"Magnolia",ha:"Home",loc:"Monroe Stadium",type:"Non-district"},
+ {date:"2027-04-13",time:"8:00 PM",prog:"hs",team:"Varsity",opp:"Austin",ha:"Home",loc:"Monroe Stadium",type:"Non-district"},
+ {date:"2027-04-16",time:"6:30 PM",prog:"hs",team:"Varsity",opp:"Gateway",ha:"Away",loc:"Gateway College Preparatory",type:"Class B district"},
+ {date:"2027-04-16",time:"8:15 PM",prog:"hs",team:"Sixes",opp:"Gateway JV",ha:"Away",loc:"Gateway College Preparatory",type:"Sixes"},
+ {date:"2027-04-20",time:"8:00 PM",prog:"hs",team:"Varsity",opp:"Westwood",ha:"Home",loc:"Monroe Stadium",type:"Class B district"}
+];
+
+/* Club dates shown in "Coming up" alongside games */
+const EVENTS = [
+ {date:"2027-01-15",prog:"youth",title:"Youth spring schedules released",meta:"Practice and game schedules come out in January",approx:"January"},
+ {date:"2027-02-15",prog:"youth",title:"Youth spring season begins",meta:"Mid-February to mid-April · up to 10 games",approx:"Mid-Feb"}
+];
+
+const COACHES = [
+ {name:"Tyler Browne",role:"Head coach · Program director",img:"img/coach-browne.jpg"},
+ {name:"Josh Harrison",role:"Assistant coach",img:"img/coach-harrison.jpg"},
+ {name:"Brady Middleton",role:"Assistant coach",img:"img/coach-middleton.jpg"},
+ {name:"Ethan McKinley",role:"Assistant coach",img:"img/coach-mckinley.jpg"}
+];
+
+/* High school roster: [number, name, position, grade]. One combined list, sorted by number. Use null for a number not yet assigned. */
+const ROSTER = [
+ [3,"Jett Wadsworth","Midfield","Sr"],[4,"Kai Wilmot","Attack","Jr"],[5,"Dax Reid","Midfield","So"],
+ [8,"Logan McDonald","Midfield","Jr"],[9,"Preston Vandenbergh","Midfield","Jr"],[10,"Jake Dunn","Midfield","Sr"],[11,"Aiden Esquivel","Attack","Jr"],[13,"Owen Hayes","Midfield","Jr"],
+ [15,"Adrian Cepeda","LSM","So"],[16,"Brett Reedy","Defense","So"],[18,"Jett Fruge","Defense","Jr"],[22,"Louis Lim","Midfield","Jr"],
+ [26,"Yazeed Abdalla","Midfield","Jr"],[28,"Trevor Kingsmore","Defense","So"],[35,"Joshua Liberman","Defense","Sr"],[42,"Hudson Baker","Midfield","Jr"],
+ [48,"Darrock O'Neill","Midfield","Jr"],[99,"Ayden Serafine","Attack","Jr"],
+ [null,"Matt Liberman","Goalie",""],[null,"Oliver Moore","Goalie",""]
+];
+
+/* Instagram posts: id is the code in the post link (instagram.com/p/ID/); save the post photo as img/ig/ID.jpg */
+const INSTAGRAM = [
+ {id:"Dg7vJgKlJK7",date:"Dec 14, 2026",text:"These Vipers represented well at the Austin Authentic. The 2030 Stangs Austin team (Austin Spradley & Cruz Wadsworth) and the Northstar High School team (Hudson Baker, Aiden Esquivel & Jett Wadsworth) both went undefeated all weekend and both teams won their championships."},
+ {id:"Dg6iYbVEa2Y",date:"Dec 13, 2026",text:"Wyatt Baker #2, Milo Furnanek #19, & Colton Haines #45 (2032s) @ the Austin Authentic"},
+ {id:"Dg6QpZZoARY",date:"Dec 13, 2026",text:"Cooper Burke & Colin Knaak (2033s) @ the Austin Authentic"},
+ {id:"Dg3axXkCHIg",date:"Dec 12, 2026",text:"What a great time celebrating our tournament win and the holiday season with our Vipers Lacrosse family! A huge thank you to all our Viper families who made the celebration possible — from the delicious food, drinks, treats and frozen hot chocolate to the fun games, prizes and opening up your home to our team!"},
+ {id:"DgoVZDfOX3Z",date:"Dec 6, 2026",text:"Two days, 6 games, and brought home the 🥇 We are Longhorn Shootout Champions! Great job Vipers."},
+ {id:"DgjKBirOE2z",date:"Dec 4, 2026",text:"Introducing our 2026–2027 Vipers Lacrosse team motto. One team. One mission. No excuses. Chosen by our Class of 2027 seniors. Embraced by every Viper. From kindergarten to senior year, we’re united by the same mindset. Every practice. Every game. Every opportunity. ALL VIPERS. LOCKED IN 🔒"},
+ {id:"DfxUQtmJhwt",date:"Nov 15, 2026",text:"Lots of Vipers playing at Texas Thrive this weekend! We are proud of our 28/29 Champions 🏅 It’s wet and cold but they delivered. Undefeated all weekend with teammates from our neighboring programs!"},
+ {id:"DffmQvapXOo",date:"Nov 8, 2026",text:"The fun, the friendships, the competition — don’t miss out on another great season with the Vipers! 🚨 NOVEMBER 10 DEADLINE! 🚨 Register by November 10 to secure your spot and get priority for your requested jersey number!"},
+ {id:"DfQiv20puiu",date:"Nov 2, 2026",text:"Weekend tournament play for these two freshman at the Cowboy Cup in Dallas!"},
+ {id:"DezWQn6EeO_",date:"Oct 22, 2026",text:"What a fun night with our Vipers and Lady Vipers! Great costumes, lots of laughs, and even better memories! A HUGE thank you to everyone who grabbed Torchy’s Tacos and supported our Vipers Lacrosse fundraiser!"},
+ {id:"DZA3nJqJAIM",date:"May 31, 2026",text:"Congrats to our 2028s for winning the Texas Draw this weekend."},
+ {id:"DXzJ6tWEV8V",date:"May 1, 2026",text:"Varsity hits the road to Houston for state playoffs! A special thanks to these Vipers families for stepping up and contributing to the cost of this weekend for the club: Baker, Corbell, Esquivel, Frugé, Reid, Stevens, Vandenbergh, Wadsworth, Wilmot."}
+].map(p => ({...p, url:`https://www.instagram.com/p/${p.id}/`, img:`img/ig/${p.id}.jpg`}));
+
+/* Team photographer: add their name and gallery link to switch on the Media page button */
+const PHOTOGRAPHER = {name:"", url:""};
+
+/* Videos. Local files: {title, file:"video/name.mp4", poster:"video/name.jpg", cat, credit}
+   YouTube instead: {title, youtube:"https://www.youtube.com/watch?v=...", img:"img/thumb.jpg"} */
+const VIDEOS = [
+ {title:"Under the lights", file:"video/under-the-lights.mp4", poster:"video/under-the-lights.jpg", cat:"Game highlights", credit:"Video: @overhand_shots_lax"},
+ {title:"Sunset game", file:"video/sunset-game.mp4", poster:"video/sunset-game.jpg", cat:"Game highlights", credit:"@viperslacrosse"},
+ {title:"Night game", file:"video/night-game.mp4", poster:"video/night-game.jpg", cat:"Game highlights", credit:"@viperslacrosse"},
+ {title:"Day game", file:"video/day-game.mp4", poster:"video/day-game.jpg", cat:"Game highlights", credit:"@viperslacrosse"}
+];
+
+/* Sponsors: {name, url, logo:"img/sponsors/name.png"} */
+const SPONSORS = [];
+
+const LEADERS = [
+ {group:"Leadership",people:[["Chris Reid","President"],["Kelly Wadsworth","VP High School"],["Jason Reedy","Secretary"]]},
+ {group:"Programs",people:[["Tyler Browne","Program Director and Head Coach"],["Seth Baker","VP Youth"],["Ted Williams","VP Youth"]]},
+ {group:"Finance",people:[["Rachel Wilmot","Treasurer"],["Amanda Vandenbergh","Fundraising"],["Tiffany Esquivel","Fundraising"]]},
+ {group:"Operations & marketing",people:[["Erin Moore","Volunteer Coordinator"],["Arin Reid","Club Administration, SportsEngine, Social Media"],["Jessica Frugé","Vipers Gear"]]}
+];
+
+const FAQ = [
+ ["My son has never played. Can he join?","Yes. Youth lacrosse starts in 1st grade and new players are welcome at every level. Fall clinics are a great place to start."],
+ ["What grades and teams are there?","Bantam (1st–2nd), Lightning (3rd–4th), Junior (5th–6th) and Senior (7th–8th). Junior and Senior include professional coaching."],
+ ["When is the season?","Spring runs mid-February to mid-April with two practices a week and up to 10 games. Optional fall clinics run in the fall."],
+ ["What does registration include?","Spring dues include a uniform package and a yard sign. Fall clinics can be added during registration."],
+ ["Do we need a USA Lacrosse membership?","Yes. Each player needs their own USA Lacrosse membership confirmation number before registering."],
+ ["When do schedules come out?","Youth practice and game schedules are released in January."],
+ ["Are payment plans available?","Payment plans are available for 5th–6th, 7th–8th and high school players. Equipment, Booster Club membership, the volunteer deposit and donations are due at registration."],
+ ["Who do I contact with questions?","Email communications@viperslax.net, or use the contact form on the Join page."]
+];
+
+/* ============================ rendering ============================ */
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const DOW = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+const pd = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+const fmt = s => { const d = pd(s); return `${MON[d.getMonth()]} ${d.getDate()}, ${d.getFullYear()}`; };
+const today = (() => { const n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); })();
+const PROG = {hs:["hs","High school"], youth:["youth","Youth"], org:["org","Club"]};
+const tag = p => `<span class="tag ${PROG[p][0]}">${PROG[p][1]}</span>`;
+const fig = (img, alt, extra="", pos="") => `<figure class="ph" ${extra}><svg aria-hidden="true"><use href="#field"/></svg>${img?`<img src="${esc(img)}" alt="${esc(alt||"")}" loading="lazy" data-photo${pos?` style="object-position:${esc(pos)}"`:""}>`:""}</figure>`;
+const byDate = (a,b) => pd(b.date) - pd(a.date);
+
+const newsCard = n => `<a class="ncard rv" href="#article-${esc(n.id)}">${fig(n.img, n.title, "", n.pos)}<div class="t"><div class="meta">${tag(n.prog)}<span>${esc(n.cat)}</span><span>${fmt(n.date)}</span></div><h3>${esc(n.title)}</h3><p class="mute" style="margin:0">${esc(n.summary)}</p></div></a>`;
+const sorted = [...NEWS].sort(byDate);
+$("homeNews").innerHTML = sorted.slice(0,3).map(newsCard).join("");
+$("hsNews").innerHTML = sorted.filter(n => n.prog==="hs" || n.cat==="High School").slice(0,3).map(newsCard).join("");
+$("youthNews").innerHTML = sorted.filter(n => n.prog==="youth" || n.cat==="Youth").slice(0,3).map(newsCard).join("") || `<p class="mute">Youth news will appear here.</p>`;
+
+/* news page with categories */
+const CATS = ["All","High School","Youth","Game Recaps","Player Highlights","Events","Announcements","Camps & Clinics"];
+let newsCat = "All";
+const renderNews = () => {
+ const list = sorted.filter(n => newsCat==="All" || n.cat===newsCat || (newsCat==="High School"&&n.prog==="hs") || (newsCat==="Youth"&&n.prog==="youth"));
+ const [lead, ...rest] = list;
+ $("newsLead").innerHTML = lead ? `<a class="lead" href="#article-${esc(lead.id)}">${fig(lead.img, lead.title, "", lead.pos)}<div class="t"><div class="meta" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--mute)">${tag(lead.prog)}<span>${esc(lead.cat)}</span><span>${fmt(lead.date)}</span></div><h3>${esc(lead.title)}</h3><p class="lede" style="margin:0">${esc(lead.summary)}</p><span style="font-weight:700">Read more →</span></div></a>` : `<div class="empty"><h3>No stories in this category yet</h3></div>`;
+ $("newsGrid").innerHTML = rest.map(newsCard).join("");
+ reveal(); photos();
+};
+$("newsCats").innerHTML = CATS.map(c => `<button data-v="${esc(c)}" aria-pressed="${c==="All"}">${esc(c)}</button>`).join("");
+$("newsCats").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; newsCat = b.dataset.v; for (const x of $("newsCats").children) x.setAttribute("aria-pressed", String(x===b)); renderNews(); });
+
+const renderArticle = id => {
+ const n = NEWS.find(x => x.id === id);
+ if (!n) { location.hash = "news"; return false; }
+ $("artBox").innerHTML = `${fig(n.img, n.title, "", n.pos)}<div class="body"><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--mute)">${tag(n.prog)}<span>${esc(n.cat)}</span><span>${fmt(n.date)}</span></div><h1>${esc(n.title)}</h1>${n.body.map(p=>`<p>${esc(p)}</p>`).join("")}<p class="note">Source: ${esc(n.src)}</p><a class="btn" href="#news">← All news</a></div>`;
+ $("artMore").innerHTML = sorted.filter(x => x.id !== id).slice(0,3).map(newsCard).join("");
+ document.title = n.title + " · Vipers Lacrosse";
+ return true;
+};
+
+/* games */
+const gameRow = g => {
+ const d = pd(g.date), past = d < today, has = g.us!=null && g.them!=null;
+ const res = has ? `${g.us>g.them?"W":g.us<g.them?"L":"T"} ${g.us}–${g.them}` : (past ? "Final on THSLL" : esc(g.time));
+ return `<div class="game"><div class="d"><b>${MON[d.getMonth()]} ${d.getDate()}</b><span>${DOW[d.getDay()]}, ${d.getFullYear()}</span></div><div class="o"><b>${g.ha==="Away"?"@ ":"vs "}${esc(g.opp)}</b><div class="tags">${tag(g.prog)}<span class="tag org">${esc(g.team)}</span><span class="tag org">${esc(g.type)}</span></div></div><div class="l">${esc(g.ha)}${g.loc?" · "+esc(g.loc):""}</div><div class="s ${has?"":"up"}">${res}</div></div>`;
+};
+const F = {prog:"all", team:"all", when:"up"};
+const renderGames = () => {
+ let list = GAMES.filter(g => (F.prog==="all"||g.prog===F.prog) && (F.team==="all"||g.team===F.team));
+ list = list.filter(g => F.when==="all" || (F.when==="up" ? pd(g.date) >= today : pd(g.date) < today));
+ list.sort((a,b) => F.when==="past" ? pd(b.date)-pd(a.date) : pd(a.date)-pd(b.date));
+ $("gameList").innerHTML = list.length ? list.map(gameRow).join("") :
+  `<div class="empty"><h3>${F.prog==="youth" ? "Youth schedules come out in January" : F.when==="past" ? "No results yet this season" : "No games match these filters"}</h3><p class="mute" style="margin:10px 0 0">${F.prog==="youth" ? "Spring youth games run mid-February to mid-April. Games will be posted here once schedules are released." : "Past high school scores and standings are on the THSLL website."}</p></div>`;
+};
+document.querySelectorAll(".filters .seg").forEach(seg => seg.addEventListener("click", e => {
+ const b = e.target.closest("button"); if (!b) return;
+ F[seg.dataset.f] = b.dataset.v;
+ for (const x of seg.querySelectorAll("button")) x.setAttribute("aria-pressed", String(x===b));
+ if (seg.dataset.f==="prog" && b.dataset.v==="youth") { F.team="all"; document.querySelectorAll('[data-f=team] button').forEach((x,i)=>x.setAttribute("aria-pressed", String(i===0))); }
+ renderGames();
+}));
+renderGames();
+
+const evRow = e => { const d = pd(e.date); return `<div class="ev"><div class="d"${e.approx?' style="font-size:22px"':""}>${e.approx?esc(e.approx):`${MON[d.getMonth()]}<br>${d.getDate()}`}<small>${e.approx?"Approx.":DOW[d.getDay()]}</small></div><div><b>${esc(e.title)}</b><span class="m">${esc(e.meta)}</span></div>${tag(e.prog)}</div>`; };
+const upcoming = [
+ ...GAMES.filter(g => pd(g.date) >= today).map(g => ({date:g.date, prog:g.prog, title:`${g.team}: ${g.ha==="Away"?"@":"vs"} ${g.opp}`, meta:`${g.time} · ${g.loc}`})),
+ ...EVENTS.filter(e => pd(e.date) >= today)
+].sort((a,b) => pd(a.date)-pd(b.date));
+$("homeEvents").innerHTML = upcoming.slice(0,5).map(evRow).join("") || `<p class="mute" style="padding:20px 0">New dates will be posted soon.</p>`;
+$("hsGames").innerHTML = GAMES.filter(g => g.prog==="hs" && pd(g.date) >= today).map(g => evRow({date:g.date, prog:"hs", title:`${g.team==="Sixes"?"Sixes: ":""}${g.ha==="Away"?"@":"vs"} ${g.opp}`, meta:[g.time, g.loc, g.type].filter(Boolean).join(" · ")})).join("") || `<p class="mute" style="padding:20px 0">The next schedule will be posted soon. <a href="#schedule">See past results</a>.</p>`;
+
+/* coaches and roster */
+$("coachGrid").innerHTML = COACHES.map(c => `<div class="coach">${fig(c.img, c.name)}<div class="t"><b>${esc(c.name)}</b><span>${esc(c.role)}</span></div></div>`).join("");
+$("rosterBox").innerHTML = `<div class="players">${[...ROSTER].sort((a,b)=>(a[0]??999)-(b[0]??999)).map(r => `<div class="pl"><span class="n">${r[0]??"–"}</span><span><b>${esc(r[1])}</b><span>${[r[2],r[3]].filter(Boolean).map(esc).join(" · ")}</span></span></div>`).join("")}</div>`;
+
+/* instagram */
+const inNews = new Set(sorted.slice(0,3).map(n => n.img));
+$("igGrid").innerHTML = INSTAGRAM.filter(p => !inNews.has(p.img)).slice(0,8).map(p => `<a href="${esc(p.url)}" aria-label="Instagram post from ${esc(p.date)}: ${esc(p.text)}">${fig(p.img, "")}<svg class="icon"><use href="#ig"/></svg><span class="cap"><span class="clamp">${esc(p.text)}</span><small>${esc(p.date)}</small></span></a>`).join("");
+$("igFeed").innerHTML = INSTAGRAM.map(p => `<article class="post"><a class="pimg" href="${esc(p.url)}" aria-label="Open this post on Instagram">${fig(p.img, p.text)}</a><div class="pb"><div class="ph-head"><img src="img/logo.png" alt="" width="34" height="34"><span><b>viperslacrosse</b><small>${esc(p.date)}</small></span></div><p>${esc(p.text)}</p><a class="more" href="${esc(p.url)}">View on Instagram →</a></div></article>`).join("");
+
+/* faq, leaders, sponsors */
+$("faq").innerHTML = FAQ.map(([q,a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
+$("leaders").innerHTML = LEADERS.map(g => `<div><h3>${esc(g.group)}</h3><ul>${g.people.map(([n,r]) => `<li><b>${esc(n)}</b><span>${esc(r)}</span></li>`).join("")}</ul></div>`).join("");
+$("logoGrid").innerHTML = SPONSORS.map(s => `<a href="${esc(s.url)}">${s.logo?`<img src="${esc(s.logo)}" alt="${esc(s.name)}">`:`<b style="color:var(--ink);font-size:18px">${esc(s.name)}</b>`}</a>`).join("") + `<div>Sponsor logos coming soon</div><a href="#join" style="border-style:dashed">Your business here →</a>`;
+
+/* photographer stand-in */
+$("pgCredit").textContent = PHOTOGRAPHER.name ? "Photos by " + PHOTOGRAPHER.name : "";
+$("pgAction").innerHTML = PHOTOGRAPHER.url ? `<a class="btn solid" href="${esc(PHOTOGRAPHER.url)}">View game galleries</a>` : `<span class="soon">Gallery link coming soon</span>`;
+const reel = v => `<div class="reel"><video controls playsinline preload="none" poster="${esc(v.poster||"")}" src="${esc(v.file)}"></video><div class="t"><b>${esc(v.title)}</b><span>${esc(v.cat||"")}${v.credit?" · "+esc(v.credit):""}</span></div></div>`;
+const local = VIDEOS.filter(v => v.file), yt = VIDEOS.filter(v => v.youtube);
+$("homeReels").innerHTML = local.slice(0,4).map(reel).join("");
+$("mediaReels").innerHTML = local.slice(0,4).map(v => `<figure><video muted loop playsinline autoplay preload="auto" poster="${esc(v.poster||"")}" src="${esc(v.file)}" aria-label="${esc(v.title)} highlight video"></video><figcaption>${esc(v.title)}<small>${esc(v.credit||"")}</small></figcaption></figure>`).join("");
+const mediaVids = () => [...document.querySelectorAll("#mediaReels video")];
+if ($("videoGrid")) $("videoGrid").innerHTML = local.length || yt.length ? local.map(reel).join("") + yt.map(v => `<a class="vid" href="${esc(v.youtube)}">${fig(v.img, v.title).replace("</figure>", `<span class="pl"><span><svg><use href="#play"/></svg></span></span></figure>`)}<div class="t"><b>${esc(v.title)}</b><span class="mute">${esc(v.cat||"")}</span></div></a>`).join("")
+ : ["Season highlights","Longhorn Shootout","Youth spring promo"].map(t => `<div class="vid">${fig("", "").replace("</figure>", `<span class="pl"><span><svg><use href="#play"/></svg></span></span></figure>`)}<div class="t"><b>${t}</b><span class="mute">Video coming soon</span></div></div>`).join("");
+
+/* hero video */
+if (HERO_VIDEO && matchMedia("(max-width:760px)").matches && !matchMedia("(prefers-reduced-motion: reduce)").matches) { const v = $("heroVid"); v.src = HERO_VIDEO; v.hidden = false; v.autoplay = true; document.querySelector(".hero").classList.add("has-video"); v.play().catch(()=>{}); }
+
+/* photos: show when the file exists */
+function photos(){ for (const img of document.querySelectorAll("img[data-photo]:not([data-ok])")) { img.dataset.ok = 1; const ok = () => img.parentElement.classList.add("has-img"), bad = () => img.remove(); if (img.complete) (img.naturalWidth ? ok : bad)(); else { img.addEventListener("load", ok); img.addEventListener("error", bad); } } }
+photos();
+
+/* scroll reveal */
+const io = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), {rootMargin:"0px 0px -8% 0px"}) : null;
+function reveal(){ for (const el of document.querySelectorAll(".rv:not(.in)")) io ? io.observe(el) : el.classList.add("in"); }
+
+/* subtle hero parallax */
+const heroPh = document.querySelector(".hero .ph");
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) addEventListener("scroll", () => { if (heroPh && $("home").classList.contains("on")) heroPh.style.transform = `translateY(${Math.min(scrollY, 900) * 0.25}px)`; }, {passive:true});
+
+/* router */
+const pages = [...document.querySelectorAll(".page")].map(p => p.id);
+const navLinks = [...document.querySelectorAll("nav.main a")];
+const TITLES = {"home":"Vipers Lacrosse Club · Austin, Texas","high-school":"Vandegrift Vipers High School Lacrosse","youth":"Vipers Youth Lacrosse · Grades 1–8","schedule":"Schedule & Results · Vipers Lacrosse","news":"News · Vipers Lacrosse","media":"Photos & Videos · Vipers Lacrosse","sponsors":"Sponsors · Vipers Lacrosse","join":"Join the Vipers · Registration & Contact"};
+const show = () => {
+ let h = location.hash.slice(1), id = h;
+ if (h.startsWith("article-")) { id = "article"; if (!renderArticle(h.slice(8))) return; }
+ else if (!pages.includes(h) || h==="article") id = "home";
+ for (const p of document.querySelectorAll(".page")) p.classList.toggle("on", p.id===id);
+ const navId = id==="article" ? "news" : id;
+ for (const a of navLinks) a.getAttribute("href")==="#"+navId ? a.setAttribute("aria-current","page") : a.removeAttribute("aria-current");
+ if (id !== "article") document.title = TITLES[id];
+ $("siteNav").classList.remove("open"); $("menuBtn").setAttribute("aria-expanded","false");
+ scrollTo(0,0); reveal(); photos();
+ for (const v of mediaVids()) { if (id==="media") { v.muted = true; v.play().catch(()=>{}); } else v.pause(); }
+};
+addEventListener("hashchange", show);
+$("menuBtn").addEventListener("click", () => { const o = $("siteNav").classList.toggle("open"); $("menuBtn").setAttribute("aria-expanded", String(o)); });
+renderNews(); show();
+
+/* contact form → email */
+const TO = "communications@viperslax.net";
+$("contactForm").addEventListener("submit", e => {
+ e.preventDefault();
+ const f = e.target, out = $("contactOut");
+ const bad = [...f.querySelectorAll("[required]")].find(i => !i.value.trim() || (i.type==="email" && !/^\S+@\S+\.\S+$/.test(i.value)));
+ if (bad) { bad.focus(); out.className = "out on"; out.textContent = "Please add your name, a valid email and a message."; return; }
+ const body = [...f.elements].filter(el => el.name && el.value.trim()).map(el => `${el.name}: ${el.value.trim()}`).join("\n");
+ const subject = "Vipers website: " + f.elements["Topic"].value;
+ out.className = "out on";
+ out.innerHTML = `<b>Your email is ready.</b> Send it to <b>${TO}</b>.<pre></pre><div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn solid" id="mOpen">Open in email app</a><button type="button" class="btn" id="mCopy">Copy message</button></div><p class="mute" id="mStat" style="margin:10px 0 0;font-size:14px"></p>`;
+ out.querySelector("pre").textContent = "Subject: " + subject + "\n\n" + body;
+ $("mOpen").href = "mailto:" + TO + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+ $("mCopy").addEventListener("click", async () => { try { await navigator.clipboard.writeText("To: "+TO+"\nSubject: "+subject+"\n\n"+body); $("mStat").textContent = "Copied. Paste it into a new email to " + TO + "."; } catch { $("mStat").textContent = "Copy didn't work here. Select the text above and copy it."; } });
+});
+}
+</script>
+</body>
+</html>
